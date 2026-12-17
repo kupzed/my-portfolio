@@ -35,15 +35,28 @@ export const aboutCards: AboutCard[] = [
 
 export const experiences: Experience[] = [
   {
+    id: "sisi-fullstack",
+    role: "Fullstack Developer",
+    company: "PT Sinergi Informatika Semen Indonesia (SISI)",
+    date: "Aug 2026 - Present",
+    description: [
+      "Developed an enterprise e-procurement platform (PROCSI Mind) with React, Laravel, and PostgreSQL.",
+      "Built the Contract Management module covering LOI, multi-tier approval workflows, digital signatures, addendum/amendment, evaluation, and closeout.",
+      "Delivered a contract dashboard with ApexCharts, advanced filters, and server-side pagination.",
+      "Refactored 15+ master data pages into a centralized table component with Excel export, and built a shared async searchable select for vendor due diligence (HRIS, Pefindo, Inaproc, SIPP).",
+      "Developed inventory transaction logs (GR/GI/TP) and PO/SO outstanding synchronization with SAP ERP (RFC/BAPI) for SIP PT Dahana.",
+    ],
+  },
+  {
     id: "indogreen-fullstack",
     role: "Fullstack Developer",
     company: "PT. Indogreen Technology And Management",
-    date: "May 2025 - Jul 2026",
+    date: "May 2025 - Present",
     description: [
-      "Built, developed, and maintained the integrated Project Management System version 1 and version 2 (frontend-v2) to support operational solutions in the Solar Power Plant (PLTS) sector.",
-      "Designed robust backend architectures using Laravel, including the creation of project data management systems and secure authentication.",
-      "Developed dynamic, responsive, and interactive User Interfaces (UI) on the frontend using Svelte and SvelteKit frameworks.",
-      "Designed, built, and integrated RESTful APIs to ensure seamless data communication between the frontend and backend.",
+      "Built and maintained internal project management systems for PLTS/PJUTS operations using Laravel, SvelteKit, Inertia/React, and MySQL, covering projects, finance, inventory, maintenance/troubleshooting logs, RBAC, audit trails, and PWA.",
+      "Revamped the official company website (indogreen.id) with SvelteKit SSR and a Laravel/Filament CMS.",
+      "Built a standalone solar energy calculator for PLTS hybrid off-grid, BESS, and PJUTS simulations, including 2026 PLN tariffs and investment feasibility analysis.",
+      "Created a Docusaurus-based technical documentation portal covering system architecture, API references, database schemas, and deployment workflows.",
     ],
   },
   {

@@ -38,8 +38,8 @@ export const heroData: HeroData = {
     "Deployment-ready delivery",
   ],
   quickStats: [
-    { id: "projects-shipped", value: "8+", label: "Projects shipped" },
-    { id: "production-apps", value: "2", label: "Production apps" },
+    { id: "projects-shipped", value: "14+", label: "Projects shipped" },
+    { id: "production-apps", value: "6+", label: "Production apps" },
     { id: "fullstack-scope", value: "Fullstack", label: "Frontend to database" },
   ],
 };

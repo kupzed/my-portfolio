@@ -75,7 +75,7 @@ export interface Skill {
 
 export interface TechIcon {
   id: string;
-  icon: IconType;
+  icon: IconType | LucideIcon;
   color: string;
   darkColor?: string;
   label: string;
