@@ -1,4 +1,4 @@
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Lock } from "lucide-react";
 import type { Project } from "@/lib/types";
 import { TechList, type IconColorGetter } from "./tech-list";
 
@@ -76,28 +76,38 @@ export function ProjectDetail({
         />
       </div>
 
-      <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <span className="text-sm font-semibold text-gray-800 dark:text-gray-200">
-          Open project:
-        </span>
-        <div className="flex flex-wrap items-center gap-3">
-          {project.links.map((link) => (
-            <a
-              key={link.id}
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Open ${project.title} ${link.label} in a new tab`}
-              className={`btn-scale inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-sm font-semibold shadow-sm transition-colors ${
-                link.variant === "primary" ? "btn-primary" : "btn-secondary"
-              }`}
-            >
-              {link.label}
-              <ExternalLink size={14} aria-hidden="true" />
-            </a>
-          ))}
+      {project.links.length > 0 ? (
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <span className="text-sm font-semibold text-gray-800 dark:text-gray-200">
+            Open project:
+          </span>
+          <div className="flex flex-wrap items-center gap-3">
+            {project.links.map((link) => (
+              <a
+                key={link.id}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${project.title} ${link.label} in a new tab`}
+                className={`btn-scale inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-sm font-semibold shadow-sm transition-colors ${
+                  link.variant === "primary" ? "btn-primary" : "btn-secondary"
+                }`}
+              >
+                {link.label}
+                <ExternalLink size={14} aria-hidden="true" />
+              </a>
+            ))}
+          </div>
         </div>
-      </div>
+      ) : (
+        <div className="mt-8 inline-flex items-center gap-2 rounded-lg border border-border-light bg-black/5 px-3.5 py-2.5 text-xs font-medium text-gray-600 dark:border-border dark:bg-white/5 dark:text-gray-300">
+          <Lock size={14} aria-hidden="true" className="shrink-0" />
+          <span>
+            Internal enterprise project — source code and live environment are
+            private.
+          </span>
+        </div>
+      )}
     </>
   );
 }
