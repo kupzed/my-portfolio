@@ -12,7 +12,6 @@ import {
   stagger,
   staggerCards,
   fadeUp,
-  viewportOnce,
   viewportOnceMore,
 } from "@/lib/motion";
 
@@ -70,7 +69,7 @@ export default function PortfolioSection() {
             variants={staggerCards}
             initial="hidden"
             whileInView="visible"
-            viewport={viewportOnce}
+            viewport={{ once: true, amount: "some" }}
             className="grid grid-cols-1 gap-6 lg:grid-cols-3"
           >
             {featuredProjects.map((project) => (
@@ -88,7 +87,7 @@ export default function PortfolioSection() {
             variants={stagger}
             initial="hidden"
             whileInView="visible"
-            viewport={viewportOnce}
+            viewport={{ once: true, amount: "some" }}
             className="mt-16"
           >
             <motion.div
@@ -111,6 +110,9 @@ export default function PortfolioSection() {
 
             <motion.div
               variants={staggerCards}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: "some" }}
               className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
             >
               {supportingProjects.map((project) => (
